@@ -9,7 +9,7 @@
 
 - What the CAP theory says is that database systems can really only meet two of the three aspects of CAP theory. This is where Hadoop comes into play because as I mentioned earlier the data that's becoming available for businesses and other companies is growing larger and larger and larger, so partitioning and the complexities around partitioning and the expense is causing companies to look at database solutions that support that aspect, and maybe they don't have a need for the other two aspects to be as fully implemented.
 
-# where Hadoop fits in the CAP theorem 
+# Where Hadoop fits in the CAP theorem 
 
 - You might be wondering where Hadoop fits in the CAP theorem implementation. As I've previously mentioned, Hadoop is designed for **scalability**. Let's understand a little bit more about how that implementation works in terms of partitioning. First of all it's important to understand that by default, Hadoop is designed to run on commodity hardware. So cheap servers, really old servers, I see this very commonly. By default you can run Hadoop storage on these cheap servers.It's also designed for portioning in that it makes three copies of the data by default and if any of the copies become bad because the hardware becomes bad or corrupt you can just pull that old hardware out and then put the new hardware in. The Hadoop file system will automatically manage that copy process. 
 
