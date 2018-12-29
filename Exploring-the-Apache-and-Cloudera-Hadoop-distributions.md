@@ -1,5 +1,11 @@
 # Exploring the Apache and Cloudera Hadoop distributions
 
+![image](https://user-images.githubusercontent.com/25560217/50540610-03ad7500-0bbb-11e9-96b3-b7055be0c1d2.png)
+
+![image](https://user-images.githubusercontent.com/25560217/50540616-188a0880-0bbb-11e9-9179-bf60612c5b9a.png)
+
+![image](https://user-images.githubusercontent.com/25560217/50540619-2770bb00-0bbb-11e9-9886-ae70c53dc85a.png)
+
 - So we've been talking for a while about Hadoop concepts and you're probably getting anxious to actually get started programming it. So how do you do that? There are a couple ways to get it, as I mentioned in previous movies. You can get the open-source version here and you see here's the main site, hadoop.apache.org. You can actually download the latest version of the binaries and set up Hadoop on your own. It does take a substantial amount of time to download and set up plain vanilla Hadoop on a Linux box, so for the purposes of this course we're going to use a virtual machine, which is a lot quicker to get started, but I wanted to show you where this site was.
 Before we leave the site I want to tell ya a little story about the yellow elephant. I actually had the good fortune to meet Doug Cutting in person, who is the primary developer of Hadoop. He didn't tell me this story, but he tells the story. His young son was playing with a yellow elephant when he was translating the Google open-source information about GFS and MapReduce into Hadoop and his son called his little elephant Hadoop. So in the beginning there was quite a lot of discussion about is it Hadoop or Hadoop? It's just simpler to pronounce it the latter.
 So if you ever wonder where the little yellow elephant came from, it was Doug Cutting's son's toy. It's kind of fun to know about that. Anyway, if you wanted to get the open-sourced version, you'd go here, but we're really not going to do that. We're going to look at various vendor distributions cause they're much easier to work with. So the one that we're going to start with is Cloudera. We're going to look at several of them. Now, to be clear, most of these vendors have a free version to try out and then they sell an enhanced version. So when you're working with this, what you're going to want to look at is you're going to look at the products, and we'll look at the various vendors.
