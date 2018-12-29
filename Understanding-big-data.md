@@ -21,3 +21,8 @@ But notice the size of the circle for Hadoop. This is somewhat reflective of the
 And that is often NoSQL. Now, I purposely didn't draw any lines between these circles because sometimes the Hadoop information goes into a relational database to some small subset of it and then it's queried through relational methods. And sometimes it goes into a NoSQL database and it's queried through NoSQL query methods. Sometimes actually just keep it in Hadoop and you run these batch processes and you take the output as usually aggregated text and you take it from there. So, there's all different methods of processing this data. But it is really important to understand that Hadoop is not a replacement for a relational database system, it’s a supplement.
 And very often, it comes with a need to also add a NoSQL system. Which, yes, adds complexity and it's really critical to understand these two components when you're thinking about Hadoop solutions.
 
+![image](https://user-images.githubusercontent.com/25560217/50535190-53fde600-0b6d-11e9-8793-8064aba1ee32.png)
+
+![image](https://user-images.githubusercontent.com/25560217/50535194-78f25900-0b6d-11e9-896c-9bf79652c272.png)
+
+![image](https://user-images.githubusercontent.com/25560217/50535198-96272780-0b6d-11e9-8346-0880037ab7fd.png)
